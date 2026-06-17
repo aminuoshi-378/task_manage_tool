@@ -1,0 +1,6 @@
+*.log
+build/
+frontend/node_modules/
+backend/target/
+.env
+.claude

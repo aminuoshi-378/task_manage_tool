@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: task-manage
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3307/task_manage
+    username: root
+    password: mysql666
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  global-config:
+    db-config:
+      id-type: auto
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+
+jwt:
+  secret: u01qplwgvvb2cif6-Slic1JlH97hjCWs4l1eyZ9yemS2VkfKEge-7wQlkn5gGUZIFR-hzOoi_hdOvxuTZhkUvw
+  expiration: 86400000
+
+server:
+  port: 8080
